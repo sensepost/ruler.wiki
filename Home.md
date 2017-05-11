@@ -5,7 +5,13 @@ Ruler is a tool that allows you to interact with Exchange servers remotely, thro
 The full low-down on how Ruler was implemented and some background regarding MAPI can be found in our blog posts: 
 * [Ruler release]
 * [Pass the Hash with Ruler]
-* [Outlook forms and shells].
+* [Outlook forms and shells]
+
+# Using Ruler
+
+* []
+* []
+* []
 
 [Ruler Release]: <https://sensepost.com/blog/2016/mapi-over-http-and-mailrule-pwnage/>
 [Pass the hash with Ruler]: <https://sensepost.com/blog/2017/pass-the-hash-with-ruler/>
