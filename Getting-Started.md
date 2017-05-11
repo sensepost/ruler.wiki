@@ -154,3 +154,5 @@ rpc: false
 rpcencrypt: true
 mapiurl: "https://outlook.office365.com/mapi/emsmdb/"
 ```
+
+[Forms]:<https://github.com/sensepost/ruler/wiki/Forms>
