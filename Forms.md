@@ -9,6 +9,7 @@ To access the Forms option, you need to use the **form** command. There are mult
 * [display](#display)
 * [add](#add)
 * [delete](#delete)
+* [send](#send)
 
 ## Setup
 
