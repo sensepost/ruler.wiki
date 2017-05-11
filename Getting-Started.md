@@ -141,6 +141,8 @@ From there you need the following info:
 * Exchange mailbox address -> this is your userdn
 * Exchange Client Access server name -> this is your mailbox
 
+If you are getting permission denied, it might be worth switching from NTLM auth to Basic auth. This is done by changing **ntlm** to __false__.
+
 A sample config file:
 
 ```
@@ -154,6 +156,7 @@ mailbox: "0003bffd-fef9-fb24-0000-000000000000@outlook.com"
 rpcurl: "https://outlook.office365.com/rpc/rpcproxy.dll"
 rpc: false
 rpcencrypt: true
+ntlm: true
 mapiurl: "https://outlook.office365.com/mapi/emsmdb/"
 ```
 
