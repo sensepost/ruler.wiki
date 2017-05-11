@@ -15,6 +15,12 @@ The full low-down on how Ruler was implemented and some background regarding MAP
 * [Forms](https://github.com/sensepost/ruler/wiki/Forms)
 * [GAL](https://github.com/sensepost/ruler/wiki/GAL)
 
+# Presentations and Videos
+
+Ruler was presented at [Troopers17], there is [recording](https://www.youtube.com/watch?v=tuc8cwOAAcA) of the talk. And the [slides](https://www.troopers.de/downloads/troopers17/TR17_Ruler.pdf).
+
+At the same time, [Liniaal] was released. This provides a stealthy communication channel through Exchange and was built using the Ruler library.
+
 # Tips and Tricks
 
 A few common issues that you may run into.
@@ -40,3 +46,5 @@ For more information on how the PtH attack works in Ruler, see our blog post: [P
 [Pass the hash with Ruler]: <https://sensepost.com/blog/2017/pass-the-hash-with-ruler/>
 [Outlook forms and shells]: <https://sensepost.com/blog/2017/outlook-forms-and-shells/>
 [Ruler on YouTube]:<https://www.youtube.com/watch?v=C07GS4M8BZk>
+[Troopers17]:<https://www.troopers.de/troopers17/talks/779-ruler-pivoting-through-exchange/>
+[Liniaal]:<https://github.com/sensepost/liniaal>
