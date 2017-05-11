@@ -58,6 +58,8 @@ Then build it
 go build
 ```
 
+If building on a different branch from master, please see [this entry](https://github.com/sensepost/ruler/issues/21) about ensuring you have the correct branch/version.
+
 # Interacting with Exchange
 
 Ruler works with both RPC/HTTP and MAPI/HTTP. Ruler favours MAPI/HTTP as this is the default in Exchange 2016 and Office365 deployments. If MAPI/HTTP fails, an attempt will be made to use RPC/HTTP. You can also force RPC/HTTP by supplying the ```--rpc``` flag.
