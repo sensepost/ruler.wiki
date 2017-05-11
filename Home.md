@@ -9,7 +9,7 @@ The full low-down on how Ruler was implemented and some background regarding MAP
 
 # Using Ruler
 
-* []
+* [Getting Started](https://github.com/sensepost/ruler/wiki/Getting-Started)
 * []
 * []
 
