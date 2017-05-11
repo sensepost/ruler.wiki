@@ -73,6 +73,28 @@ Deleting an existing is done in a similar way to deleting rules.
 
 If the form has a rule associated with it (you used ```--rule``` when creating the form), Ruler will detect the rule and offer to delete it for you.
 
+# Send
+
+Forms has it's own send command that can be used to trigger a form. This is great for triggering a form, which was created for persistence. You can even send the email from another account.
+
+To send a message to trigger a form:
+
+```
+./ruler --email john@msf.com form send --prefix superduper
+```
+
+You can optionally provide a custom subject, body and target.
+
+* --subject - this allows you to provide a string with a custom signature
+* --body - provide a custom email body
+* --target - send the email to another user
+
+Let's imagine you created a form called **superduper** in the inbox of the user **koos@msf.com**. You've subsequently lost access to the inbox, as the user changed their password.
+You can still trigger the form, as long as you've got an Exchange server to send the email from.
+
+```
+./ruler --email myownuser@someotherdomain.com form send --prefix superduper --subject "Hi Koos" --body "Hi Koos,\nJust checking in." --target koos@msf.com
+```
 
 [rules]:<https://github.com/sensepost/ruler/wiki/rules#delete>
 [Outlook forms and shells]: <https://sensepost.com/blog/2017/outlook-forms-and-shells/>

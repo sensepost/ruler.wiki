@@ -15,12 +15,6 @@ If you run into issues with Authentication (and you know the creds are correct),
 
 The global ```--verbose``` flag will also give you some insight into the process being used by the autodiscover service.
 
-## --domain is not always needed
-
-Another interesting thing to note, is that Ruler doesn't require the ```--domain``` for authentication or autodiscover in most cases. The autodiscover service works off the email addresses domain. If you find that authentication is failing, it might mean that you require the internal domain name as part of the authentication string. For this, you will need to add ```--domain DOMAIN``` to your requests. This will ensure that NTLM auth does ```DOMAIN\USERNAME``` in the authentication sequence, instead of ```.\USERNAME```.  
-
-Basic rule, use ```--domain``` with bruteforce (it uses this to figure out the autodiscover URL), otherwise leave it off.
-
 
 # Brute-force for credentials
 
