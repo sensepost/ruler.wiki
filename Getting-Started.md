@@ -160,4 +160,6 @@ ntlm: true
 mapiurl: "https://outlook.office365.com/mapi/emsmdb/"
 ```
 
+More information on the Config option is available in this [issue](https://github.com/sensepost/ruler/issues/31)
+
 [Forms]:<https://github.com/sensepost/ruler/wiki/Forms>
