@@ -116,3 +116,41 @@ To view the local options: ```./ruler command --help```
 ## The config file
 
 Ruler allows you to supply data via the config file. This allows you to supply values for instances where Exchange may not be exposing the Autodiscover service.
+
+The fields such as *email*, *username*, can be left blank, as these can be supplied through the *global flags*.
+
+Using the config file is simple, just pass the config file location as a global option:
+
+```
+./ruler --config config.yml check
+```
+
+Mandatory options are:
+
+* userdn
+* mailbox
+* rpcurl -- if *rpc* is set to true
+* mapiurl -- if *rpc* is set to false
+
+Most values can be found in OWA, through the Options->About tab. The URL is usually: https://owadomain/?ae=Options&t=About
+
+From there you need the following info:
+
+* Exchange mailbox address -> this is your userdn
+* Exchange Client Access server name -> this is your mailbox
+
+A sample config file:
+
+```
+username: ""
+email: ""
+password: ""
+hash: ""
+domain: ""
+userdn: "/o=First Organization/ou=Exchange Administrative Group(FYDIBOHF23SPDLT)/cn=Recipients/cn=0003BFFDFEF9FB24"
+mailbox: "0003bffd-fef9-fb24-0000-000000000000@outlook.com"
+rpcurl: "https://outlook.office365.com/rpc/rpcproxy.dll"
+rpc: false
+rpcencrypt: true
+mapiurl: "https://outlook.office365.com/mapi/emsmdb/"
+```
