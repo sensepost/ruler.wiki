@@ -13,6 +13,7 @@ The full low-down on how Ruler was implemented and some background regarding MAP
 * [Brute-Force](https://github.com/sensepost/ruler/wiki/Brute-Force)
 * [Rules](https://github.com/sensepost/ruler/wiki/Rules)
 * [Forms](https://github.com/sensepost/ruler/wiki/Forms)
+* [Homepage](https://github.com/sensepost/ruler/wiki/Homepage)
 * [GAL](https://github.com/sensepost/ruler/wiki/GAL)
 
 # Presentations and Videos
@@ -20,6 +21,8 @@ The full low-down on how Ruler was implemented and some background regarding MAP
 Ruler was presented at [Troopers17], there is [recording](https://www.youtube.com/watch?v=tuc8cwOAAcA) of the talk. And the [slides](https://www.troopers.de/downloads/troopers17/TR17_Ruler.pdf).
 
 At the same time, [Liniaal] was released. This provides a stealthy communication channel through Exchange and was built using the Ruler library.
+
+The forms and homepage attacks were presented at [EkoParty13].
 
 # Tips and Tricks
 
@@ -55,3 +58,4 @@ Basic rule, use ```--domain``` with bruteforce (it uses this to figure out the a
 [Ruler on YouTube]:<https://www.youtube.com/watch?v=C07GS4M8BZk>
 [Troopers17]:<https://www.troopers.de/troopers17/talks/779-ruler-pivoting-through-exchange/>
 [Liniaal]:<https://github.com/sensepost/liniaal>
+[EkoParty13]:<https://ekoparty.org/charla.php?id=699>

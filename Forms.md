@@ -63,6 +63,10 @@ This is a great way to auto-trigger the form, without requiring any user interac
 
 You will need to delete the newly created rule once your payload has triggered. This can be done using the delete command outlined [rules].
 
+## Raw VBScript
+
+If you don't want to use the built in template with the Item_Open triggers etc, you can supply a raw script by using the ```--raw``` option. This will simply insert your supplied VBScript directly into an empty script template.
+
 
 # Delete
 
