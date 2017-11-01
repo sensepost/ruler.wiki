@@ -6,6 +6,7 @@ The full low-down on how Ruler was implemented and some background regarding MAP
 * [Ruler release]
 * [Pass the Hash with Ruler]
 * [Outlook forms and shells]
+* [Outlook Homepage attack]
 
 # Using Ruler
 
@@ -59,3 +60,4 @@ Basic rule, use ```--domain``` with bruteforce (it uses this to figure out the a
 [Troopers17]:<https://www.troopers.de/troopers17/talks/779-ruler-pivoting-through-exchange/>
 [Liniaal]:<https://github.com/sensepost/liniaal>
 [EkoParty13]:<https://ekoparty.org/charla.php?id=699>
+[Outlook Homepage attack]:<https://sensepost.com/blog/2017/outlook-home-page-another-ruler-vector/>
