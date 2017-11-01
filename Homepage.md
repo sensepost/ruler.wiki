@@ -64,5 +64,5 @@ Deleting an existing is done in a similar way to deleting rules.
 
 
 [rules]:<https://github.com/sensepost/ruler/wiki/rules#delete>
-[Outlook Home Page]: <https://sensepost.com/blog/2017/Outlook_Home_Page_–_Another_Ruler_Vector/>
+[Outlook Home Page]: <https://sensepost.com/blog/2017/outlook-home-page-another-ruler-vector/>
 [@monoxgas]:<https://twitter.com/monoxgas>
