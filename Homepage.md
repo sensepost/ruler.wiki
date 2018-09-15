@@ -61,8 +61,11 @@ Deleting an existing is done in a similar way to deleting rules.
 ./ruler --email john@msf.com homepage delete
 ```
 
+# Persistence
 
+Microsoft patched this attack by preventing the Homepage from being set remotely. Ben Wilson found that you can still use the homepage for persistence if you have access to the host. He documented this in an excellent blog post: [https://medium.com/@bwtech789/outlook-today-homepage-persistence-33ea9b505943](https://medium.com/@bwtech789/outlook-today-homepage-persistence-33ea9b505943) 
 
 [rules]:<https://github.com/sensepost/ruler/wiki/rules#delete>
 [Outlook Home Page]: <https://sensepost.com/blog/2017/outlook-home-page-another-ruler-vector/>
 [@monoxgas]:<https://twitter.com/monoxgas>
+[soutcast]:<https://medium.com/@bwtech789/outlook-today-homepage-persistence-33ea9b505943>
