@@ -26,13 +26,13 @@ The easiest way to use Ruler is through the pre-built binaries. These are kept u
 
 Ruler is written in Go so you'll need to have [Go setup](https://golang.org/doc/install) to run/build the project from source. The easiest way to get up and running from source is through ```go get```.
 
-Get it through Go:
-```
-go get github.com/sensepost/ruler
+Get it through Go, make sure you have go modules support:
+```bash
+ GO111MODULE=on go get github.com/sensepost/ruler
 ```
 
 You can now run the app through ```go run``` in the GOPATH/src/github.com/sensepost/ruler directory:
-```
+```bash
 go run ruler.go -h
 ```
 
